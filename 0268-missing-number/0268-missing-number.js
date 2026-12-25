@@ -3,11 +3,13 @@
  * @return {number}
  */
 var missingNumber = function(nums) {
-    let arr = nums.sort((a,b)=>a-b);
-    for(let i=0;i<arr.length;i++){
+    
+    let n= nums.length;
+    
+    let arr= nums.sort((a,b)=>a-b);
+    for(let i=0;i<=n;i++){
         if(arr[i]!=i){
-            return i
+            return i;
         }
     }
-    return arr.length
 };
